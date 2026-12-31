@@ -1,12 +1,39 @@
 {
+  "name": "main",
+  "displayName": "Family Memories",
   "expo": {
-    "scheme": "acme",
+    "scheme": "familymemories",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "orientation": "default",
     "web": {
-      "output": "static"
+      "output": "static",
+      "favicon": "./assets/favicon.png"
     },
-    "name": "my-app",
-    "slug": "my-app"
+    "name": "Family Memories",
+    "slug": "family-memories",
+    "ios": {
+      "bundleIdentifier": "com.familymemories.app"
+    },
+    "android": {
+      "package": "com.familymemories.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2052D1",
+        "monochromeImage": "./assets/monochrome-icon.png"
+      }
+    },
+    "plugins": [
+      "expo-web-browser",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Family Memories cần quyền truy cập thư viện ảnh và video để tải kỉ niệm gia đình lên Google Drive."
+        }
+      ],
+      "expo-video",
+      "expo-audio"
+    ]
   }
 }
